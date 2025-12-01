@@ -1,0 +1,8 @@
+[package]
+edition = "2024"
+name = "neurotrader-id-type"
+version = "0.1.0"
+
+[dependencies]
+serde = {version = "1.0.228", features = ["derive"]}
+uuid = {version = "1.18.1", features = ["serde", "v4", "zerocopy"]}
