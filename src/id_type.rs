@@ -16,6 +16,12 @@ macro_rules! id_type {
             }
         }
 
+        impl Default for $name {
+            fn default() -> Self {
+                Self(Uuid::default())
+            }
+        }
+
         impl From<&str> for $name {
             fn from(s: &str) -> Self {
                 let uuid = Uuid::parse_str(s).expect("Invalid UUID string");
