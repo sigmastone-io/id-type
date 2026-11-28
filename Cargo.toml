@@ -1,7 +1,13 @@
+# SPDX-FileCopyrightText: 2025-2026 Sigmastone OÜ
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
 [package]
 edition = "2024"
 name = "id-type"
 version = "0.1.0"
+description = "A macro for UUID-backed identifier newtypes."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/sigmastone-io/id-type"
 
 [dependencies]
 serde = {version = "1.0.229", features = ["derive"]}
